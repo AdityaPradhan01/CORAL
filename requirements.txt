@@ -1,0 +1,2 @@
+# Core dependencies for Coral
+requests>=2.31.0
